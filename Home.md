@@ -1,4 +1,5 @@
-## Team 36
+## Team Members
+Team number: 36
 | Name  | CCID |
 | ------------- | ------------- |
 | Connor McLaughlan | mclaugh1 |
@@ -8,12 +9,12 @@
 | Yunhe Zhao | yunhe1 |
 | Shalomi Hron | hron |
 
-## Meetings:
-### With TA:
+## Meetings
+### With TA
  - Meeting 1:
  - Meeting 2: (02/08/22) 18:30 - 18:53
 
-### Other:
+### Other
  - Meeting 1: (02/07/22) 20:00 - 20:40
  - Meeting 2: (02/08/22) 18:53 - x:xx
 

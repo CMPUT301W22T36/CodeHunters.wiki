@@ -1,4 +1,13 @@
 # Wiki!
+# Team 36
+| Name  | CCID |
+| ------------- | ------------- |
+| Connor McLaughlan | mclaugh1 |
+| Bhavya Madan | bmadan |
+| Josh Wutzke | jwutzke |
+| Mehul Gadhia | mgadhia |
+| Yunhe Zhao | yunhe1 |
+| Shalomi Hron | hron |
 
 
 # Meetings with TA:

@@ -18,4 +18,4 @@
  - Meeting 2: (02/08/22) 18:53 - x:xx
 
 ## App package name:
-**com.CMPUT301W22T36.CodeHunters**
+*com.CMPUT301W22T36.CodeHunters*

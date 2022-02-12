@@ -11,7 +11,7 @@ Team number: 36
 
 ## Meetings
 ### With TA
- - Meeting 1:
+ - Meeting 1: (02/01/22) 18:30 - 19:00
  - Meeting 2: (02/08/22) 18:30 - 18:53
 
 ### Other

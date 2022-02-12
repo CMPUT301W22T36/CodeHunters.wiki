@@ -35,6 +35,7 @@
 	- How are we gonna do meeting minutes?
 		- In the wiki (like this :))
 	- Should we do a once over of the backlog?
+\t\t- test
 	- What will be done for the halfway
 
 - Roundtable

@@ -18,5 +18,5 @@ Team number: 36
 
 
 
-## App package name:
+## App package name
 *com.cmput301w22t36.codehunters*

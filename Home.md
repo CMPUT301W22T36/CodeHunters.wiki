@@ -1,5 +1,4 @@
 ## Product Backlog
-[Meeting minutes](Meeting-Minutes)  
 [Backlog board](https://github.com/CMPUT301W22T36/CodeHunters/projects/1)
 
 ## Team Members
@@ -14,6 +13,7 @@ Team number: 36
 | Shalomi Hron | hron |
 
 ## Meetings
+[Meeting minutes](Meeting-Minutes)  
 ### With TA
  - (1) Meeting 1: (02/01/22) 18:30 - 19:00
  - (3) Meeting 2: (02/08/22) 18:30 - 18:53

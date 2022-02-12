@@ -15,12 +15,14 @@ Team number: 36
 ## Meetings
 [Meeting minutes](Meeting-Minutes)  
 
- - Meeting 1: (02/01/22) 18:30 - 19:00 ***TA Present*** 
- - Meeting 2: (02/07/22) 20:00 - 20:40
- - Meeting 3: (02/08/22) 18:30 - 18:53 ***TA Present*** 
- - Meeting 4: (02/08/22) 18:53 - 20:45
- - Meeting 5: (02/11/22) 17:00 - 18:10
- - Meeting 6: (02/12/22) 17:00 - 18:10
+| Meeting | Date | Time Start | Time End | TA Present |
+|:-:| -------- | :---: | :------: | :-: |
+| 1 | 02/01/22 | 18:30 | 19:00 | :heavy_check_mark:  |
+| 2 | 02/07/22 | 20:30 | 20:40 |   |
+| 3 | 02/08/22 | 18:30 | 18:53 | :heavy_check_mark:  |
+| 4 | 02/08/22 | 18:53 | 20:45 |   |
+| 5 | 02/11/22 | 17:00 | 18:10 |   |
+| 6 | 02/12/22 | 19:30 | XX:XX |   |
 
 
 

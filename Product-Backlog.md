@@ -2,7 +2,7 @@ A more in depth view of the backlog can be found on the [backlog project](https:
 
 | Code | Title |
 | --- | :-- |
-| GS 01.01.01 | Firebase Manager Class |
+| GS 01.01.01 | Firebase Manager Class ***\*The backlog might not be the right place for this, as it is a lower level component in the project scheme.***|
 | US 01.01.01 | Add QR codes to account |
 | US 01.02.01 | See what QR codes I have added to my account |
 | US 01.03.01 | Ability to delete QR codes from account |

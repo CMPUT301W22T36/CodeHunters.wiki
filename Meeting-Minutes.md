@@ -10,7 +10,7 @@
 	- Feedback
 		- Josh
 			- Whoopies, we don't need a login screen
-			- ask for name or scan insted probably
+			- ask for name or scan instead probably
 		- Shalomi
 			- need to add in a show profile/edit profile screen
 		- Bhavya

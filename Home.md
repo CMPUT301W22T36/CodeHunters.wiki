@@ -1,6 +1,7 @@
-## Team Members
+## Team
 
 Team number: 36
+### Members
 | Name  | CCID |
 | ------------- | ------------- |
 | Connor McLaughlan | mclaugh1 |

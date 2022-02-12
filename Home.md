@@ -15,14 +15,14 @@ Team number: 36
 ## Meetings
 [Meeting minutes](Meeting-Minutes)  
 ### With TA
- - (1) Meeting 1: (02/01/22) 18:30 - 19:00
- - (3) Meeting 2: (02/08/22) 18:30 - 18:53
+ 1. (1) Meeting 1: (02/01/22) 18:30 - 19:00
+ 2. (3) Meeting 2: (02/08/22) 18:30 - 18:53
 
 ### Other
- - (2) Meeting 1: (02/07/22) 20:00 - 20:40
- - (4) Meeting 2: (02/08/22) 18:53 - 20:45
- - (5) Meeting 3: (02/11/22) 17:00 - 18:10
- - (6) Meeting 4: (02/12/22) 17:00 - 18:10
+ 1. (2) Meeting 1: (02/07/22) 20:00 - 20:40
+ 2. (4) Meeting 2: (02/08/22) 18:53 - 20:45
+ 3. (5) Meeting 3: (02/11/22) 17:00 - 18:10
+ 4. (6) Meeting 4: (02/12/22) 17:00 - 18:10
 
 ## App package name:
 *com.cmput301w22t36.codehunters*

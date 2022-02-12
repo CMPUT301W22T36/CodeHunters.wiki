@@ -21,27 +21,27 @@
 		- Add in flow arrows and comments
 		
 
--Review CRC Cards
-	-Feedback
-		*Looks pretty good, needs a bit of a clean up
-	-Next steps
-		*Tidy up the cards and make language consistent
+- Review CRC Cards
+	- Feedback
+		- Looks pretty good, needs a bit of a clean up
+	- Next steps
+		- Tidy up the cards and make language consistent
 
 
--Getting Ready for submission
-	-Getting the github wiki setup
-		*Mehul
-		*Connor
-	-How are we gonna do meeting minutes?
-		*In
-	-Should we do a once over of the backlog?
-	-What will be done for the halfway
+- Getting Ready for submission
+	- Getting the github wiki setup
+		- Mehul
+		- Connor
+	- How are we gonna do meeting minutes?
+		- In the wiki (like this :))
+	- Should we do a once over of the backlog?
+	- What will be done for the halfway
 
--Roundtable
-	-Josh
-		*I wanna do the firebase
+- Roundtable
+	- Josh
+		- I wanna do the firebase
 
 
--TA Questions
-	*How to implement UUID / Login
-	*Where should we get started on the app creation
+- TA Questions
+	- How to implement UUID / Login
+	- Where should we get started on the app creation

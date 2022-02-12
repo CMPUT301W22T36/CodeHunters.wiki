@@ -29,14 +29,14 @@
 
 
 - Getting Ready for submission
- - Getting the github wiki setup
-  - Mehul
-  - Connor
- - How are we gonna do meeting minutes?
-  - In the wiki (like this :))
- - Should we do a once over of the backlog?
-  - next meeting 
- - What will be done for the halfway
+  - Getting the github wiki setup
+    - Mehul
+    - Connor
+  - How are we gonna do meeting minutes?
+    - In the wiki (like this :))
+  - Should we do a once over of the backlog?
+    - next meeting 
+  - What will be done for the halfway
 
 - Roundtable
 	- Josh

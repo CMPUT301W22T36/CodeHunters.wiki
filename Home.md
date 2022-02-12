@@ -22,6 +22,7 @@ Team number: 36
  - (2) Meeting 1: (02/07/22) 20:00 - 20:40
  - (4) Meeting 2: (02/08/22) 18:53 - 20:45
  - (5) Meeting 3: (02/11/22) 17:00 - 18:10
+ - (6) Meeting 4: (02/12/22) 17:00 - 18:10
 
 ## App package name:
 *com.cmput301w22t36.codehunters*

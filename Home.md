@@ -13,7 +13,8 @@ Team number: 36
 
 
 ## Meetings
-[Meeting minutes](Meeting-Minutes)  
+[History](https://github.com/CMPUT301W22T36/CodeHunters/wiki/Meetings#meeting-history)  
+[Meeting minutes](https://github.com/CMPUT301W22T36/CodeHunters/wiki/Meetings#meeting-minutes)  
 
 
 

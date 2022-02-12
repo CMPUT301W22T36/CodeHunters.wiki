@@ -1,3 +1,6 @@
+## Product Backlog
+https://github.com/CMPUT301W22T36/CodeHunters/projects/1
+
 ## Team Members
 Team number: 36
 | Name  | CCID |

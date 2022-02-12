@@ -37,10 +37,27 @@
   - Should we do a once over of the backlog?
      - next meeting 
   - What will be done for the halfway
+     - all of the S1 and S2
 
 - Roundtable
-	- Josh
-		- I wanna do the firebase
+  - Bhavya
+    - Storyboarding team should meet up this weekend
+      - next meeting Saturday at 7:30pm
+  - Connor
+    - Wants to work on firebase too
+  - Josh
+    - I wanna do the firebase
+    - Try to make the CRC cards look pretty
+  - Mehul
+    - not much, gonna work on the product backlog and finish up storyboarding
+    - wants to be involved in the firebase too 
+  - Shalomi
+    - wanna go over the description again and double check stuff
+    - would be dope if someone made a logo for the app
+      - Mehul thinks it would be fun and will do it
+  - Yunhe
+    - just wanna flush out the storyboarding
+
 
 
 - TA Questions

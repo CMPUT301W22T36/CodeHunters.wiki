@@ -13,10 +13,6 @@
 
 
 ## Meeting Minutes
-### Meeting 1:
-### Meeting 2:
-### Meeting 3:
-### Meeting 4:
 ### Meeting 5:
   - Review Storyboarding
     - Feedback
@@ -72,3 +68,7 @@
   - TA Questions
     - How to implement UUID / Login
     - Where should we get started on the app creation
+### Meeting 4:
+### Meeting 3:
+### Meeting 2:
+### Meeting 1:

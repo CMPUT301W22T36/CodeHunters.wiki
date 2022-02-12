@@ -11,13 +11,13 @@ Team number: 36
 
 ## Meetings
 ### With TA
- - Meeting 1: (02/01/22) 18:30 - 19:00
- - Meeting 2: (02/08/22) 18:30 - 18:53
+ - (1) Meeting 1: (02/01/22) 18:30 - 19:00
+ - (3) Meeting 2: (02/08/22) 18:30 - 18:53
 
 ### Other
- - Meeting 1: (02/07/22) 20:00 - 20:40
- - Meeting 2: (02/08/22) 18:53 - 20:45
- - Meeting 3: (02/11/22) 17:00 - XX:XX
+ - (2) Meeting 1: (02/07/22) 20:00 - 20:40
+ - (4) Meeting 2: (02/08/22) 18:53 - 20:45
+ - (5) Meeting 3: (02/11/22) 17:00 - XX:XX
 
 ## App package name:
 *com.cmput301w22t36.codehunters*

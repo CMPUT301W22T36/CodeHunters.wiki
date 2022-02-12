@@ -14,15 +14,6 @@ Team number: 36
 ## Meetings
 [Meeting minutes](Meeting-Minutes)  
 
-| Meeting | Date | Time Start | Time End | TA Present |
-|:-:| -------- | :---: | :------: | :-: |
-| 1 | 02/01/22 | 18:30 | 19:00 | :heavy_check_mark:  |
-| 2 | 02/07/22 | 20:30 | 20:40 |   |
-| 3 | 02/08/22 | 18:30 | 18:53 | :heavy_check_mark:  |
-| 4 | 02/08/22 | 18:53 | 20:45 |   |
-| 5 | 02/11/22 | 17:00 | 18:10 |   |
-| 6 | 02/12/22 | 19:30 | XX:XX |   |
-
 
 
 ## App package name:

@@ -1,4 +1,5 @@
 ## Product Backlog
+[Meeting minutes](Meeting-Minutes)
 https://github.com/CMPUT301W22T36/CodeHunters/projects/1
 
 ## Team Members

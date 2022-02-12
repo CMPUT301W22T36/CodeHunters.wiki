@@ -1,6 +1,14 @@
 ## Product Backlog
 [Backlog board](https://github.com/CMPUT301W22T36/CodeHunters/projects/1)
 
+| Code | Title |
+| --- | :-- |
+| GS 01.01.01 | Firebase Manager Class |
+| US 01.01.01 | Add QR codes to account |
+| US 01.02.01 | See what QR codes I have added to my account |
+| US 01.03.01 | Ability to delete QR codes from account |
+
+
 ## Team Members
 Team number: 36
 | Name  | CCID |

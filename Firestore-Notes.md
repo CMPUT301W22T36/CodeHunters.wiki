@@ -1,4 +1,7 @@
 # Will probably be deleted later.
+# From [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model):
+
+
 
   - Cloud Firestore is optimized for storing large collections of small documents.
     - Each document contains a set of key-value pairs.

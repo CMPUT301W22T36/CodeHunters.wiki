@@ -1,13 +1,13 @@
 ## Meeting History
 
-| Meeting | Date | Time Start | Time End | TA Present |
-|:-:| -------- | :---: | :------: | :-: |
-| 1 | 02/01/22 | 18:30 | 19:00 | :heavy_check_mark:  |
-| 2 | 02/07/22 | 20:30 | 20:40 |   |
-| 3 | 02/08/22 | 18:30 | 18:53 | :heavy_check_mark:  |
-| 4 | 02/08/22 | 18:53 | 20:45 |   |
-| 5 | 02/11/22 | 17:00 | 18:10 |   |
-| 6 | 02/12/22 | 19:30 | XX:XX |   |
+| Meeting | Date | Time Start | Time End | TA Present | Attendance |
+|:-:| -------- | :---: | :------: | :-: | :-: |
+| 1 | 02/01/22 | 18:30 | 19:00 | :heavy_check_mark:  | All members present |
+| 2 | 02/07/22 | 20:30 | 20:40 |   | All members present |
+| 3 | 02/08/22 | 18:30 | 18:53 | :heavy_check_mark:  | All members present |
+| 4 | 02/08/22 | 18:53 | 20:45 |   | All members present |
+| 5 | 02/11/22 | 17:00 | 18:10 |   | All members present |
+| 6 | 02/12/22 | 19:30 | XX:XX |   | |
 
 -----
 
@@ -68,7 +68,42 @@
   - TA Questions
     - How to implement UUID / Login
     - Where should we get started on the app creation
-### Meeting 4:
-### Meeting 3:
+### Meetings 3 and 4:
+  - TA Feedback:
+    - Story points ~ number of hours required
+    - Risk level: how critical the component is and its level of priority
+    - Reminder: embed the storyboard and CRC cards using .svg
+  - Completed:
+    - Integrated everyone's individual work for team scrum board backlog
+    - Brainstormed storyboard layout and major activities
+    - Brainstormed major CRC card classes
+  - Next Steps:
+    - The storyboarding and CRC card teams will meet individually to start work
+    - Next Meeting: 02/11/22
 ### Meeting 2:
+  - Completed:
+    - Distribute responsibilities for Project Part 2 backlog
+      - Player - Mehul
+      - Game QR Codes - Bhavya
+      - Player QR Codes and Player Profile - Conner
+      - Owner and Privacy - Josh
+      - Scoring - Yunhe
+      - Location and Searching - Shalomi
+  - Next Steps:
+    - Integrate individual work for the Backlog
+    - Next Meeting: 02/08/22
+  - TA Questions:
+    - Risk metrics? Story point metrics?
+    - Is a UML required for Project Part 2?
+    - How are meeting minutes documented?
 ### Meeting 1:
+  - TA Feedback:
+    - Suggested tools:
+      - https://miro.com/
+      - https://www.figma.com/
+  - Completed:
+    - Established contact with TA
+    - Project Part 1 and Lab 4 group exercise
+  - Next Steps:
+    - Prepare Project Part 2 and assign work to individuals
+    - Next Meeting: 02/07/22

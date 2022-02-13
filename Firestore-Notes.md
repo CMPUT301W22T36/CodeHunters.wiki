@@ -48,6 +48,10 @@ Document = 📄
 ```java
 DocumentReference alovelaceDocumentRef = db.collection("users").document("alovelace");
 ```
+For simplicity, documents can be referenced by path too:
+```java
+DocumentReference alovelaceDocumentRef = db.document("users/alovelace");
+```
 
 #### Reference to collection
 ```java

@@ -1,5 +1,5 @@
 # Will probably be deleted later.
-# From [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model):
+## From [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model):
 
 
 
@@ -7,7 +7,7 @@
     - Each document contains a set of key-value pairs.
     - If either the collection or document does not exist, Cloud Firestore creates it.
 
-## Documents
+### Documents
   - Simple document: 
       ```
       📄 alovelace
@@ -24,7 +24,7 @@
         born : 1815
       ```
 
-## Collections
+### Collections
 Collection = 📁  
 Document = 📄
 ```

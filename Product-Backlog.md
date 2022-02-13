@@ -1,7 +1,7 @@
 A more in depth view of the backlog can be found on the [backlog project](https://github.com/CMPUT301W22T36/CodeHunters/projects/1).
 
 | **Code** | **Description** | **Story Points** | **Risk Level** | **Status** |
-| --- | :-- | --- | --- | --- |
+| --- | :-- | :-: | :-: | :-: |
 | GS 01.01.01 | Firebase Manager Class ***\*The backlog might not be the right place for this, as it is a lower level component in the project scheme.***| N/A | N/A | Incomplete |
 | [US 01.01.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/3) | As a player, I want to add new QR codes to my account. | 8 | High | Incomplete |
 | [US 01.02.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/10) | As a player, I want to see what QR codes I have added to my account. | 2 | High | Incomplete |

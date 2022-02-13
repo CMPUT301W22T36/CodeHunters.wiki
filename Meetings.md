@@ -14,7 +14,14 @@
 
 ## Meeting Minutes
 ### Meeting 6:
-  - ....
+  - CRC meeting:
+     - Flushed out purposes of objects
+     - started planning for potential ways to manage firestore
+     - added CRC Cards to the Wiki
+
+
+  - Storyboard Meeting:
+     - *notes*
 
 ### Meeting 5:
   - Review Storyboarding

@@ -1,4 +1,4 @@
-## Meeting History
+## History
 
 | Meeting | Date | Time Start | Time End | TA Present | Attendance |
 |:-:| -------- | :---: | :------: | :-: | :-: |

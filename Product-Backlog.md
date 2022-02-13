@@ -1,4 +1,4 @@
-A more in depth view of the backlog can be found on the [backlog project](https://github.com/CMPUT301W22T36/CodeHunters/projects/1).
+A more in depth view of the backlog can be found on the [backlog project](https://github.com/CMPUT301W22T36/CodeHunters/projects/1). Items marked as "S1" and "S2" are to be completed for the halfway point.
 
 | **Code** | **Description** | **Story Points** | **Risk Level** | **Status** |
 | --- | :-- | :-: | :-: | :-: |

@@ -92,5 +92,5 @@ You can create a subcollection called messages for every room document in your r
 
 
 ### Questions:
-  - Does Firebase use a persistent or non-persistent connection?
+  - Does Firebase use a persistent or non-persistent connection? Can Firebase send unprompted data updates, and if so, how do we implement registration of handlers?
 

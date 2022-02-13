@@ -3,7 +3,7 @@
 | Meeting | Date | Time Start | Time End | TA Present | Attendance |
 |:-:| -------- | :---: | :------: | :-: | :-: |
 | 1 | 02/01/22 | 18:30 | 19:00 | :heavy_check_mark:  | All members present |
-| 2 | 02/07/22 | 20:30 | 20:40 |   | All members present |
+| 2 | 02/07/22 | 20:20 | 20:40 |   | All members present |
 | 3 | 02/08/22 | 18:30 | 18:53 | :heavy_check_mark:  | All members present |
 | 4 | 02/08/22 | 18:53 | 20:45 |   | All members present |
 | 5 | 02/11/22 | 17:00 | 18:10 |   | All members present |

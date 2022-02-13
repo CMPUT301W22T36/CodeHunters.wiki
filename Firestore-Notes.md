@@ -40,3 +40,18 @@ Document = 📄
         born : 1912
 ```
 
+### References
+  - You can create a reference whether or not data exists there.
+  - Creating a reference does not perform any network operations.
+
+#### Reference to document
+```java
+DocumentReference alovelaceDocumentRef = db.collection("users").document("alovelace");
+```
+
+#### Reference to collection
+```java
+CollectionReference usersCollectionRef = db.collection("users");
+```
+
+

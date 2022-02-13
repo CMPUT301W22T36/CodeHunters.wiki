@@ -25,10 +25,10 @@
       ```
 
 ### Collections
-Collection = 📁  
+Collection = 🗂  
 Document = 📄
 ```
-📁 users
+🗂 users
     📄 alovelace
         first : "Ada"
         last : "Lovelace"
@@ -40,11 +40,14 @@ Document = 📄
         born : 1912
 ```
 
+
 ### References
+
   - You can create a reference whether or not data exists there.
   - Creating a reference does not perform any network operations.
 
 #### Reference to document
+
 ```java
 DocumentReference alovelaceDocumentRef = db.collection("users").document("alovelace");
 ```
@@ -54,8 +57,35 @@ DocumentReference alovelaceDocumentRef = db.document("users/alovelace");
 ```
 
 #### Reference to collection
+
 ```java
 CollectionReference usersCollectionRef = db.collection("users");
 ```
 
+
+### Subcollections
+
+You can create a subcollection called messages for every room document in your rooms collection:
+```
+🗂 rooms
+
+    📄 roomA
+
+    name : "my chat room"
+
+        🗂 messages
+
+            📄 message1
+
+            from : "alex"
+            msg : "Hello World!"
+
+            📄 message2
+
+            ...
+
+    📄 roomB
+
+    ...
+```
 

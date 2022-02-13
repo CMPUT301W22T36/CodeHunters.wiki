@@ -1,11 +1,9 @@
-# Will probably be deleted later.
 ## From [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model):
-
-
 
   - Cloud Firestore is optimized for storing ***large collections*** of ***small documents***.
     - Each document contains a set of key-value pairs.
     - If either the collection or document does not exist, Cloud Firestore creates it.
+
 
 ### Documents
   - Simple document: 
@@ -24,7 +22,9 @@
         born : 1815
       ```
 
+
 ### Collections
+
 Collection = 🗂  
 Document = 📄
 ```
@@ -45,6 +45,7 @@ Document = 📄
 
   - You can create a reference whether or not data exists there.
   - Creating a reference does not perform any network operations.
+
 
 #### Reference to document
 
@@ -92,6 +93,7 @@ You can create a subcollection called messages for every room document in your r
 
 
 ## Questions
+
   - Does Firebase use a one-way or two-way connection? 
     - Can Firebase send unprompted data updates, and if so, how do we implement registration of handlers?
     - **Answer:** [Firebase can utilize a two-way connection.](https://firebase.google.com/docs/firestore/query-data/listen)

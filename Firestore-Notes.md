@@ -1,0 +1,39 @@
+# Will probably be deleted later.
+
+  - Cloud Firestore is optimized for storing large collections of small documents.
+    - Each document contains a set of key-value pairs.
+    - If either the collection or document does not exist, Cloud Firestore creates it.
+
+## Documents
+  - Simple document: 
+      ```
+      📄 alovelace
+        first : "Ada"
+        last : "Lovelace"
+        born : 1815
+      ```
+  - Nested document:
+      ```
+      📄 alovelace
+        name :
+          first : "Ada"
+          last : "Lovelace"
+        born : 1815
+      ```
+
+## Collections
+Collection = 📁  
+Document = 📄
+```
+📁 users
+    📄 alovelace
+        first : "Ada"
+        last : "Lovelace"
+        born : 1815
+
+    📄 aturing
+        first : "Alan"
+        last : "Turing"
+        born : 1912
+```
+

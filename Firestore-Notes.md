@@ -88,4 +88,5 @@ You can create a subcollection called messages for every room document in your r
 
     ...
 ```
+ - ***Deleting a document does not delete its subcollections!***
 

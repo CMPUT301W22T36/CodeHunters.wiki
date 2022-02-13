@@ -91,7 +91,16 @@ You can create a subcollection called messages for every room document in your r
  - ***Deleting a document does not delete its subcollections!***
 
 
-### Questions:
-  - Does Firebase use a persistent or non-persistent connection? 
+### Questions
+  - Does Firebase use a one-way or two-way connection? 
     - Can Firebase send unprompted data updates, and if so, how do we implement registration of handlers?
+    - **Answer:** [Firebase can utilize a two-way connection.](https://firebase.google.com/docs/firestore/query-data/listen)
 
+
+### Design
+
+  - ArrayAdapter:
+    - [Uses *observer class* to watch it's items for updates.](https://stackoverflow.com/a/59188221)
+    - Maybe this should be it's own generic class (AutoArrayAdapter).
+  - Firebaseable objects
+    - Each Firebaseable object is responsible for registering itself for updates.

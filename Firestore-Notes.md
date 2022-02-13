@@ -3,7 +3,7 @@
 
 
 
-  - Cloud Firestore is optimized for storing large collections of small documents.
+  - Cloud Firestore is optimized for storing ***large collections*** of ***small documents***.
     - Each document contains a set of key-value pairs.
     - If either the collection or document does not exist, Cloud Firestore creates it.
 

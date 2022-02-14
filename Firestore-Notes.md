@@ -134,12 +134,13 @@ docRef.addSnapshotListener(new EventListener<DocumentSnapshot>() {
 
 ## Solution 1
 ![FSData UML](https://github.com/CMPUT301W22T36/CodeHunters/blob/main/doc/Static/FSData.svg)
-```java
 
+```java
 // FSData is a base class for any class storing data on Firestore.
 // Lists should keep a collection of such subclasses, and use an Observer to 
 // check for updates.
-class FSData {
+
+class FSData extends observable {
     private string path = null;
 
     public FSData(string path) {
@@ -172,12 +173,16 @@ class FSData {
 
     private void handleUpdate(DocumentSnapshot snapshot);  // Used to handle updates from database.
 
-    public void get();
+    public void get() {
+        this.setChanged();
+        this.notifyObservers();
+    }
     public void post();
     public void put();
     public void delete();
 }
 ```
+
 All classes that want to store data in Firestore should inherit from this base class. These subclasses would be solely responsible for handling updates recieved from Firestore (and sending updates to Firestore).
 
   - Pros:

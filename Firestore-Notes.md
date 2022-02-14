@@ -189,6 +189,6 @@ All classes that want to store data in Firestore should inherit from this base c
     - Data subclasses would handle everything. Very clean solution. (loose coupling)
     - Override-able updateHandler provides an easy way for subclasses to modify attributes. Behind an error guard as well, so errors won't need to be handled.
     - If for some reason errors do need to be checked in a specialized manner, there is an override-able errorChecker method. 
-    - TODO: Observable
+    - Observable
   - Cons:
 

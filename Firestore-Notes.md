@@ -1,4 +1,7 @@
-## This section of the wiki is being created as a tool to help us learn about and better understand Firestore. Additionally, this will likely become a quick reference for us to be able to use while developing with firestore for this application.
+## Purpose
+This section of the wiki is being created as a tool to help us learn about and better understand Firestore. Additionally, this will likely become a quick reference for us to be able to use while developing with firestore for this application.
+
+***
 
 ## From [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model):
 

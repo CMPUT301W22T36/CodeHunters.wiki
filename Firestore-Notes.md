@@ -159,7 +159,7 @@ class FSData extends observable {
             @Override
             public void onEvent(@Nullable DocumentSnapshot snapshot,
                                 @Nullable FirebaseFirestoreException e) {
-                if (snapshot != null && snapshot.exists() && this.checkErrors(snapshot, e)) {
+                if (snapshot != null && snapshot.exists() && !this.checkErrors(snapshot, e)) {
                     this.handleUpdate(snapshot);  // Shouldn't be null at this point.
                 }
             }

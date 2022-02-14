@@ -91,6 +91,29 @@ You can create a subcollection called messages for every room document in your r
 ```
  - ***Deleting a document does not delete its subcollections!***
 
+## [Snapshot Listeners](https://firebase.google.com/docs/firestore/query-data/listen)
+```java
+final DocumentReference docRef = db.collection("cities").document("SF");
+docRef.addSnapshotListener(new EventListener<DocumentSnapshot>() {
+    @Override
+    public void onEvent(@Nullable DocumentSnapshot snapshot,
+                        @Nullable FirebaseFirestoreException e) {
+        if (e != null) {
+            Log.w(TAG, "Listen failed.", e);
+            return;
+        }
+
+        if (snapshot != null && snapshot.exists()) {
+            Log.d(TAG, "Current data: " + snapshot.getData());
+        } else {
+            Log.d(TAG, "Current data: null");
+        }
+    }
+});
+```
+  - A document can be watched for updates.
+  - On an update, the registered handler will be run.
+
 
 ## Questions
 

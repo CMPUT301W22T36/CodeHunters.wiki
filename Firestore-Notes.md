@@ -156,3 +156,8 @@ class FSData {
 }
 ```
 All classes that want to store data in Firestore should inherit from this base class. These subclasses would be solely responsible for handling updates recieved from Firestore (and sending updates to Firestore).
+
+  - Pros:
+    - Data subclasses would handle everything. Very clean solution.
+  - Cons:
+

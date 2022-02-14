@@ -153,7 +153,7 @@ class FSData {
             @Override
             public void onEvent(@Nullable DocumentSnapshot snapshot,
                                 @Nullable FirebaseFirestoreException e) {
-                if (snapshot != null && snapshot.exists() && this.checkErrors(e)) {
+                if (snapshot != null && snapshot.exists() && this.checkErrors(snapshot, e)) {
                     this.handleUpdate(snapshot);  // Shouldn't be null at this point.
                 }
             }
@@ -161,7 +161,8 @@ class FSData {
         
     }
 
-    private bool checkErrors(@Nullable FirebaseFirestoreException e) {
+    private bool checkErrors(@Nullable DocumentSnapshot snapshot,
+                                @Nullable FirebaseFirestoreException e) {
         // Used to check errors when database sends update.
         if (e != null) {
             return true;

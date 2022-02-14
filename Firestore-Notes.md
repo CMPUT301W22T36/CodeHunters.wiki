@@ -128,7 +128,6 @@ docRef.addSnapshotListener(new EventListener<DocumentSnapshot>() {
     - Could use this instead of our own classes. Provides views and adapters.
   - ArrayAdapter:
     - [Uses *observer class* to watch it's items for updates.](https://stackoverflow.com/a/59188221)
-    - Maybe this should be it's own generic class (AutoArrayAdapter).
   - Firebaseable objects
     - Each Firebaseable object is responsible for registering itself for updates.
  

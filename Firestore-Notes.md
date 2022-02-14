@@ -111,6 +111,7 @@ You can create a subcollection called messages for every room document in your r
  
 
 ## Solution 1
+![FSData UML](https://github.com/CMPUT301W22T36/CodeHunters/blob/main/doc/Static/FSData.svg)
 ```java
 
 // FSData is a base class for any class storing data on Firestore.

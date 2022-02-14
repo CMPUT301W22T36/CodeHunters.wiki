@@ -108,3 +108,51 @@ You can create a subcollection called messages for every room document in your r
     - Maybe this should be it's own generic class (AutoArrayAdapter).
   - Firebaseable objects
     - Each Firebaseable object is responsible for registering itself for updates.
+ 
+
+## Solution 1
+```java
+
+// FSData is a base class for any class storing data on Firestore.
+// Lists should keep a collection of such subclasses, and use an Observer to 
+// check for updates.
+class FSData {
+    private string path = null;
+
+    public FSData(string path) {
+        // path: The path to the document (including collection in the path)
+        this.path = path;
+
+        FirebaseFirestore db = FirebaseFirestore.getInstance();
+        DocumentReference docRef = db.document(path);
+
+        docRef.addSnapshotListener(new EventListener<DocumentSnapshot>() {
+            @Override
+            public void onEvent(@Nullable DocumentSnapshot snapshot,
+                                @Nullable FirebaseFirestoreException e) {
+                if (snapshot != null && snapshot.exists() && this.checkErrors()) {
+                    this.handleUpdate(snapshot);  // Shouldn't be null at this point.
+                }
+            }
+        });
+        
+    }
+
+    private bool checkErrors() {
+        // Used to check errors when database sends update.
+        if (e != null) {
+            Log.w(TAG, "Listen failed.", e);
+            return true;
+        }
+        return false;
+    }
+
+    private void handleUpdate(DocumentSnapshot snapshot);  // Used to handle updates from database.
+
+    public void get();
+    public void post();
+    public void put();
+    public void delete();
+}
+```
+All classes that want to store data in Firestore should inherit from this base class. These subclasses would be solely responsible for handling updates recieved from Firestore (and sending updates to Firestore).

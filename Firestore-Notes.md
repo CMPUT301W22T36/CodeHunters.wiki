@@ -143,7 +143,7 @@ class FSData {
     private string path = null;
 
     public FSData(string path) {
-        // path: The path to the document (including collection in the path)
+        // path: The path to the document (including collection in the path, ex. "collection/document")
         this.path = path;
 
         FirebaseFirestore db = FirebaseFirestore.getInstance();

@@ -1,3 +1,1 @@
-# User Interface Mockups:
-
-# Storyboard Sequences:
+# User Interface Mockups & Storyboard Sequences:

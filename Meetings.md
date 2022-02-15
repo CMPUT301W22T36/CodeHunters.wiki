@@ -14,6 +14,11 @@
 
 
 ## Meeting Minutes
+
+
+### Meeting 7:
+
+
 ### Meeting 6:
   - CRC meeting:
      - Flushed out purposes of objects

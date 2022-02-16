@@ -21,17 +21,20 @@
 
 
 ### Meeting 7:
-  - Questions for TA:
+  - Questions for TA and feedback:
     - Josh:
       - How should we get a Unique User ID (UUID) and/or do account creation?
-        - **Answer:** Should have username and password for accounts.
+        - **Answer:** Should have usernames for accounts. No specific implementation required when obtaining device ID: can simply google how to obtain the UUID. Can assume the SIM cards won't be changed so UUID is acceptable.
       - How do we know who has admin access for bad qrs, deleting users etc?
-        - **Answer:** Create admin account in database.
+        - **Answer:** Create admin access account in database.
       - How do you recommend we get the ball rolling now? eg. Do we just dive into creating classes or should we make a UML?
-        - **Answer:** Start with rough UML, then classes. Refine UML as project is developed.
+        - **Answer:** Start with rough UML, then classes. Refine UML as project is developed. Begin implementing unit tests right away alongside your code. Checkout using GitHub actions.
 
   - Updates from TA:
     - Our group is on schedule.
+  - Next steps:
+    - Begin UML and plan sprints.
+    - Next Meeting: 02/16/22
 
 ### Meeting 6:
   - CRC meeting:

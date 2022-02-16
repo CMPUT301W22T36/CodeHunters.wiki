@@ -17,6 +17,7 @@
 ## Meeting Minutes
 
 ### Meeting 8:
+  - Planning of sprints 1-4
 
 
 ### Meeting 7:

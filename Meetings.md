@@ -22,12 +22,15 @@
 ### Meeting 7:
   - Questions for TA:
     - Josh:
-      - How do we know who has admin access for bad qrs, deleting users etc?
       - How should we get a Unique User ID (UUID) and/or do account creation?
+        - **Answer:** Should have username and password for accounts.
+      - How do we know who has admin access for bad qrs, deleting users etc?
+        - **Answer:** Create admin account in database.
       - How do you recommend we get the ball rolling now? eg. Do we just dive into creating classes or should we make a UML?
+        - Start with rough UML, then classes. Refine UML as project is developed.
 
   - Updates from TA:
-    - *placeholder*
+    - Our group is on schedule.
 
 ### Meeting 6:
   - CRC meeting:

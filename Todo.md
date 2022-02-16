@@ -1,0 +1,1 @@
+  - Auto-merge on pass of GitHub actions

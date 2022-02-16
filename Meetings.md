@@ -23,6 +23,9 @@
       - How should we get a Unique User ID (UUID) and/or do account creation?
       - How do you recommend we get the ball rolling now? eg. Do we just dive into creating classes or should we make a UML?
 
+  - Updates from TA:
+    - *placeholder*
+
 ### Meeting 6:
   - CRC meeting:
      - Flushed out purposes of objects

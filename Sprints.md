@@ -6,6 +6,7 @@
 ## Sprint 2
 
   - Time: Feb 20 - Feb 26
+  - ***Reading week***
 
 
 ## Sprint 3

@@ -27,7 +27,7 @@
       - How do we know who has admin access for bad qrs, deleting users etc?
         - **Answer:** Create admin account in database.
       - How do you recommend we get the ball rolling now? eg. Do we just dive into creating classes or should we make a UML?
-        - Start with rough UML, then classes. Refine UML as project is developed.
+        - **Answer:** Start with rough UML, then classes. Refine UML as project is developed.
 
   - Updates from TA:
     - Our group is on schedule.

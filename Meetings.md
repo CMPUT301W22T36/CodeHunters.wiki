@@ -8,7 +8,7 @@
 | 4 | 02/08/22 | 18:53 | 20:45 |   | All members present |
 | 5 | 02/11/22 | 17:00 | 18:10 |   | All members present |
 | 6 | 02/12/22 | 19:30 | 20:40 |   | All members present |
-| 7 | 02/15/22 | 19:30 | XX:XX | :heavy_check_mark: |  |
+| 7 | 02/15/22 | 18:30 | XX:XX | :heavy_check_mark: | Josh absent |
 
 -----
 
@@ -17,7 +17,11 @@
 
 
 ### Meeting 7:
-
+  - Questions for TA:
+    - Josh:
+      - How do we know who has admin access for bad qrs, deleting users etc?
+      - How should we get a Unique User ID (UUID) and/or do account creation?
+      - How do you recommend we get the ball rolling now? eg. Do we just dive into creating classes or should we make a UML?
 
 ### Meeting 6:
   - CRC meeting:

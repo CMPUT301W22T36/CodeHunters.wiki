@@ -18,6 +18,7 @@
 
 ### Meeting 8:
   - Planning of sprints 1-4
+  - How do we want to tackle UML? (sprint 1?)
 
 
 ### Meeting 7:

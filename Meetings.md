@@ -24,31 +24,30 @@
       - Rough plan of Database structure
       - Delegate some classes to get started on app creation
     - Sprint 2 (Feb 23 - March 01):
-      - Basic Firestore access
-      - Profile Class
-        - get UUID
-      - QRCode Class
-      - Be able to scan QR codes 
-        - Also implement QR code list
-           - Deletion too
+      - Basic Firestore access (GS 01.01.01)
+      - Profile Class (US 04.01.01)
+        - get UUID (US 04.02.01)
+      - QRCode Class (US 01.01.01, US 08.01.01)
+      - Be able to scan QR codes (Portion of US 02.01.01)
+        - Also implement QR code list (US 02.03.01, US 01.02.01)
+           - Deletion too (US 01.03.01)
     - Sprint 3 (March 01 - 08):
-      - Be able to generate QR codes
-      - QR code login
-      - adding score, geolocation, and photo of QR code
+      - Be able to generate QR codes and QR code login (US 03.01.01)
+      - adding score, geolocation, and photo of QR code (US 02.01.01)
       - add sorting methods to scanned code list
-      - Make the map
+      - Make the map (Portion of US 06.01.01)
         - not pulling actual codes
         - able to add pins and stuff (dummy ones for now)
         - opens to the player's current location
     - Sprint 4 (March 08 - March 14):
-      - implement other player profiles
-        - search for other players
-        - view that player's codes and stats
-      - putting the QR codes on the map (finishing the map)
-      - Some kind of deletion of malicious codes and players for the owner
+      - implement other player profiles (US 01.07.01)
+        - search for other players (US 05.01.01)
+        - view that player's codes and stats (US 02.04.01)
+      - putting the QR codes on the map (finishing the map) (US 06.01.01)
+      - Some kind of deletion of malicious codes and players for the owner (US 09.03.01)
         - Sounds like the firestore console will be good enough
-      - add in banner for your scores (eg. total scans, total score, best code, worst code)
-      - list of nearby QRcodes
+      - add in banner for your scores (eg. total scans, total score, best code, worst code) (US 01.05.01)
+      - list of nearby QRcodes (US 05.02.01)
 
 
 ### Meeting 7:

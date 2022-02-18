@@ -9,7 +9,7 @@
 | 5 | 02/11/22 | 17:00 | 18:10 |   | All members present |
 | 6 | 02/12/22 | 19:30 | 20:40 |   | All members present |
 | 7 | 02/15/22 | 18:53 | 19:09 | :heavy_check_mark: | Josh absent |
-| 8 | 02/17/22 | 19:00 | XX:XX |  |  |
+| 8 | 02/17/22 | 18:00 | XX:XX |  |  |
 
 -----
 

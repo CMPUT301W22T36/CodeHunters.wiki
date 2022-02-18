@@ -18,12 +18,12 @@
 
 ### Meeting 8:
   - Planning of sprints 1-4
-    - Sprint 1 ():
+    - Sprint 1 (Fed 17 - 23):
       - Make UML from the CRCs we have
       - Plan a meeting when Connor can make it for a group work session
       - Rough plan of Database structure
       - Delegate some classes to get started on app creation
-    - Sprint 2 ():
+    - Sprint 2 (Feb 23 - March 01):
       - Basic Firestore access
       - Profile Class
         - get UUID
@@ -31,7 +31,7 @@
       - Be able to scan QR codes 
         - Also implement QR code list
            - Deletion too
-    - Sprint 3 ():
+    - Sprint 3 (March 01 - 08):
       - Be able to generate QR codes
       - QR code login
       - adding score, geolocation, and photo of QR code
@@ -40,7 +40,7 @@
         - not pulling actual codes
         - able to add pins and stuff (dummy ones for now)
         - opens to the player's current location
-    - Sprint 4 ():
+    - Sprint 4 (March 08 - March 14):
       - implement other player profiles
         - search for other players
         - view that player's codes and stats

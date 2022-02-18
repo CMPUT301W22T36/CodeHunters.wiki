@@ -18,7 +18,37 @@
 
 ### Meeting 8:
   - Planning of sprints 1-4
-  - How do we want to tackle UML? (sprint 1?)
+    - Sprint 1 ():
+      - Make UML from the CRCs we have
+      - Plan a meeting when Connor can make it for a group work session
+      - Rough plan of Database structure
+      - Delegate some classes to get started on app creation
+    - Sprint 2 ():
+      - Basic Firestore access
+      - Profile Class
+        - get UUID
+      - QRCode Class
+      - Be able to scan QR codes 
+        - Also implement QR code list
+           - Deletion too
+    - Sprint 3 ():
+      - Be able to generate QR codes
+      - QR code login
+      - adding score, geolocation, and photo of QR code
+      - add sorting methods to scanned code list
+      - Make the map
+        - not pulling actual codes
+        - able to add pins and stuff (dummy ones for now)
+        - opens to the player's current location
+    - Sprint 4 ():
+      - implement other player profiles
+        - search for other players
+        - view that player's codes and stats
+      - putting the QR codes on the map (finishing the map)
+      - Some kind of deletion of malicious codes and players for the owner
+        - Sounds like the firestore console will be good enough
+      - add in banner for your scores (eg. total scans, total score, best code, worst code)
+      - list of nearby QRcodes
 
 
 ### Meeting 7:

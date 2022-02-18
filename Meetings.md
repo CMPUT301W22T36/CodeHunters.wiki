@@ -33,7 +33,7 @@
         - Also implement QR code list (US 02.03.01, US 01.02.01)
            - Deletion too (US 01.03.01)
     - Sprint 3 (March 01 - 08):
-      - Be able to generate QR codes and QR code login (US 03.01.01)
+      - Be able to generate QR codes and QR code login (US 03.02.01)
       - adding score, geolocation, and photo of QR code (US 02.01.01)
       - add sorting methods to scanned code list
       - Make the map (Portion of US 06.01.01)
@@ -45,7 +45,7 @@
         - search for other players (US 05.01.01)
         - view that player's codes and stats (US 02.04.01)
       - putting the QR codes on the map (finishing the map) (US 06.01.01)
-      - Some kind of deletion of malicious codes and players for the owner (US 09.03.01)
+      - Some kind of deletion of malicious codes and players for the owner (US 09.02.01, US 09.03.01)
         - Sounds like the firestore console will be good enough
       - add in banner for your scores (eg. total scans, total score, best code, worst code) (US 01.05.01)
       - list of nearby QRcodes (US 05.02.01)

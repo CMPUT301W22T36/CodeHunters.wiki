@@ -15,8 +15,8 @@ A more in depth view of the backlog can be found on the [backlog project](https:
 | [US 02.03.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/13) | As a player, I want to be able to browse QR codes that I own. | 2 | Medium | Incomplete |
 | [US 02.04.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/15) | As a player, I want to be able to browse QR codes that other players have scanned. | 2 | Medium | Incomplete |
 | [US 02.05.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/18) | As a player, I want to see that other players have scanned the same QR code. | 2 | Low | Incomplete |
-| [US 03.01.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/22) | As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status. | 8 | High | Incomplete |
-| [US 03.02.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/6) | As a player, I want to be able to generate a QR code so that I can log in to another device with the same account.  | 5 | Low | Incomplete |
+| [US 03.01.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/6) | As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status. | 8 | High | Incomplete |
+| [US 03.02.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/22) | As a player, I want to be able to generate a QR code so that I can log in to another device with the same account.  | 5 | Low | Incomplete |
 | [US 04.01.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/25) | As a player, I want a profile with a unique username and my contact information. | 2 | Low | Incomplete |
 | [US 04.02.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/27) | As a player, I do not want to log into my application using a username and password as my device can identify me. | 6 | High | Incomplete |
 | [US 05.01.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/1) | As a player, I want to search for other players by username. | 2 | Low | Incomplete |

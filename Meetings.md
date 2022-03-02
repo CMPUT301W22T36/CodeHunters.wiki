@@ -10,7 +10,7 @@
 | 6 | 02/12/22 | 19:30 | 20:40 |   | All members present |
 | 7 | 02/15/22 | 18:53 | 19:09 | :heavy_check_mark: | Josh absent |
 | 8 | 02/17/22 | 18:00 | 18:47 |  | Connor absent |
-| 9 | 03/01/22 | 18:00 | XX:XX |  |  |
+| 9 | 03/01/22 | 18:00 | XX:XX | :heavy_check_mark: | Hua absent (just joined) |
 
 -----
 

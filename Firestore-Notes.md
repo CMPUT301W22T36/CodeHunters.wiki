@@ -198,6 +198,7 @@ All classes that want to store data in Firestore should inherit from this base c
 
 
 ### Class for handling queries that return a list of values (collections)
+- Could be a generic class.
 ```java
 class FSQuery implements Observer {...}
 ```

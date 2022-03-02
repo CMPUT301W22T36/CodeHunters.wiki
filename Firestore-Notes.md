@@ -197,9 +197,10 @@ All classes that want to store data in Firestore should inherit from this base c
 - Observable
 
 
-### Class for handling queries that return a list of values (collections)
+### List of FSData
 - Could be a generic class.
 - (maybe?) implements some array datatype so it is easily operated on with [] brackets.
+- Method for querying FSData
 ```java
-class FSQuery implements Observer {...}
+class FSList implements Observer {...}
 ```

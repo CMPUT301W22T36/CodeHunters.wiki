@@ -10,12 +10,67 @@
 | 6 | 02/12/22 | 19:30 | 20:40 |   | All members present |
 | 7 | 02/15/22 | 18:53 | 19:09 | :heavy_check_mark: | Josh absent |
 | 8 | 02/17/22 | 18:00 | 18:47 |  | Connor absent |
-| 9 | 03/01/22 | 18:00 | XX:XX | :heavy_check_mark: | Hua absent (just joined) |
+| 9 | 03/01/22 | 18:30 | 21:30 | :heavy_check_mark: | Hua absent (just joined) |
+| 10 | 03/07/22 | 20:00 | XX:XX |  | Connor absent |
 
 -----
 
 
 ## Meeting Minutes
+
+### Meeting 10:
+  - Quick Catch up meeting
+  - Introductions for Hua
+    - Roundtable introduction (not the roundtable below)
+    - Maybe a tour of the git
+    - A tour of our tools and resources
+      - Lucidchart
+      - Figma
+      - Firebase?
+  - Roundtable
+    - Josh
+      - Status
+        - placeholder
+      - Issues
+        - placeholder
+      - Other
+        - placeholder
+    - Yunhue
+      - Status
+        - placeholder
+      - Issues
+        - placeholder
+      - Other
+        - placeholder
+    - Bhavia
+      - Status
+        - placeholder
+      - Issues
+        - placeholder
+      - Other
+        - placeholder
+    - Mehul
+      - Status
+        - placeholder
+      - Issues
+        - placeholder
+      - Other
+        - placeholder
+    - Josh
+      - Status
+        - placeholder
+      - Issues
+        - placeholder
+      - Other
+        - placeholder
+
+### Meeting 9:
+  - Mostly a working session
+    - Made UML Diagram
+  - Meeting with TA
+    - We are a little behind but not crazy, we just took a break over reading week.
+  - Assigned/Selected tasks for everyone to work on
+    - On backlog
 
 ### Meeting 8:
   - Planning of sprints 1-4

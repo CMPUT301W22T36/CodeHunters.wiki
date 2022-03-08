@@ -11,7 +11,7 @@
 | 7 | 02/15/22 | 18:53 | 19:09 | :heavy_check_mark: | Josh absent |
 | 8 | 02/17/22 | 18:00 | 18:47 |  | Connor absent |
 | 9 | 03/01/22 | 18:30 | 21:30 | :heavy_check_mark: | Hua absent (just joined) |
-| 10 | 03/07/22 | 20:00 | XX:XX |  | Connor absent |
+| 10 | 03/07/22 | 20:15 | 20:55 |  | Connor absent |
 
 -----
 
@@ -30,39 +30,39 @@
   - Roundtable
     - Josh
       - Status
-        - placeholder
+        - Have the map fragment working and showing user location
+        - Know the gist of how pins work, can implement when we have a qrlist
       - Issues
-        - placeholder
-      - Other
-        - placeholder
+        - need something else to work on or the qrlist to be ready for me to continue the map
     - Yunhe
       - Status
-        - placeholder
+        - nearly done qr generator
+        - next will finish the qrcode login
       - Issues
-        - placeholder
-      - Other
-        - placeholder
+        - looking good
     - Bhavya
       - Status
-        - placeholder
+        - implemented the qrcode scanning
+        - can take photos of the code location
       - Issues
-        - placeholder
+        - looking good
       - Other
-        - placeholder
+        - done his task, we'll assign a new one tomorrow
     - Mehul
       - Status
-        - placeholder
+        - has the QRCode class pretty much done
+        - started making a customlist for qrcodes
+        - has a layout for the adapter
       - Issues
-        - placeholder
-      - Other
-        - placeholder
-    - Josh
+        - looking good, it was tricky to get the fragment to work at first but it's resolved now
+    - Shalomi
       - Status
-        - placeholder
+        - working on getting the user profile fragment
+        - working on making user class
+        - getting login with uuid setup
       - Issues
-        - placeholder
-      - Other
-        - placeholder
+        - we will have to use the username for the unique id/database key
+          - then have an entry in the database with each device id for that account
 
 ### Meeting 9:
   - Mostly a working session

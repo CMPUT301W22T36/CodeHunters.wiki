@@ -35,14 +35,14 @@
         - placeholder
       - Other
         - placeholder
-    - Yunhue
+    - Yunhe
       - Status
         - placeholder
       - Issues
         - placeholder
       - Other
         - placeholder
-    - Bhavia
+    - Bhavya
       - Status
         - placeholder
       - Issues

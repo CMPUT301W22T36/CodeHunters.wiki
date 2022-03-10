@@ -217,8 +217,9 @@ class FSList implements Observer {...}
 ## Solution 2
 
 - Use POD (POJO) for everything
-- One central FireStore manager (singleton) for adding, updating, or deleting all objects
-- POD can be put straight into the FireStore manager, no need for fancy serialization methods
+- One central Firestore manager (singleton) for adding, updating, or deleting all objects
+- POD can be put straight into the Firestore manager, no need for fancy serialization methods
+- The Firestore manager should be used to register objects to be updated when their remote instance in the database changes
 
 ```java
 class PODExample {
@@ -227,3 +228,4 @@ class PODExample {
     int getX() { return x; }
     void setX(int x) { this.x = x; }
 }
+```

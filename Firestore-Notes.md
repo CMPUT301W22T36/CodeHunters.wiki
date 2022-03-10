@@ -205,7 +205,7 @@ All classes that want to store data in Firestore should inherit from this base c
 class FSList implements Observer {...}
 ```
 
-
+---
 ## Needs:
 
 - Store simple object (no nested lists)

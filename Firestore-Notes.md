@@ -204,3 +204,12 @@ All classes that want to store data in Firestore should inherit from this base c
 ```java
 class FSList implements Observer {...}
 ```
+
+
+## Needs:
+
+- Store simple object (no nested lists)
+- Query objects in a collection
+- Automatically update simple objects when database is updated
+- Maintain a list of simple objects
+

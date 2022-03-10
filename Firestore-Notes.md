@@ -213,3 +213,17 @@ class FSList implements Observer {...}
 - Automatically update simple objects when database is updated
 - Maintain a list of simple objects
 
+
+## Solution 2
+
+- Use POD (POJO) for everything
+- One central FireStore manager (singleton) for adding, updating, or deleting all objects
+- POD can be put straight into the FireStore manager, no need for fancy serialization methods
+
+```java
+class PODExample {
+    private int x;
+    
+    int getX() { return x; }
+    void setX(int x) { this.x = x; }
+}

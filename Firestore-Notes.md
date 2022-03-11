@@ -229,3 +229,7 @@ class PODExample {
     void setX(int x) { this.x = x; }
 }
 ```
+---
+## Applicable Design Patterns
+- DAO DTO
+- Repository pattern

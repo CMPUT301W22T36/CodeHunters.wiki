@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W22T36/CodeHunters/blob/main/doc/Static/User_Interface_Mockups_and_Storyboard_Sequences.svg)
+![](https://github.com/CMPUT301W22T36/CodeHunters/blob/main/doc/Static/Project%20Part%203%20Storyboarding.svg)

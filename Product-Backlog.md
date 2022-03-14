@@ -2,7 +2,7 @@ A more in depth view of the backlog can be found on the [backlog project](https:
 
 Project Past 2 overview: Items marked as "S1" and "S2" in the linked backlog are to be completed for the halfway point.
 
-Project Past 3 updates: Issues marked under the "Halfway Point" milestone in the linked backlog are to be completed for the halfway point.
+Project Past 3 updates: Issues marked complete under "Status" in the table below are to be completed for the halfway point.
 
 
 | **Code** | **Description** | **Story Points** | **Risk Level** | **Status** |

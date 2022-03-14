@@ -12,11 +12,18 @@
 | 8 | 02/17/22 | 18:00 | 18:47 |  | Connor absent |
 | 9 | 03/01/22 | 18:30 | 21:30 | :heavy_check_mark: | Hua absent (just joined) |
 | 10 | 03/07/22 | 20:15 | 20:55 |  | Connor absent |
+| 11 | 03/08/22 | 18:00 | 20:00 | :heavy_check_mark: | All members present |
 
 -----
 
 
 ## Meeting Minutes
+
+### Meeting 11:
+  - Work session
+  - Merged all of our branches to get everyone up to date
+  - Performed manual intent testing to make sure app works properly
+  - Planned next steps for which features we wanted to work on
 
 ### Meeting 10:
   - Quick Catch up meeting

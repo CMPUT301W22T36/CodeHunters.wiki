@@ -1,3 +1,5 @@
+For specifics on the user stories planned for each sprint, see [Meetings](https://github.com/CMPUT301W22T36/CodeHunters/wiki/Meetings).
+
 ## Sprint 1
 
   - Time: Feb 13 - Feb 19

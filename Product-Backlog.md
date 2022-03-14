@@ -15,7 +15,7 @@ Project Past 3 updates: Issues marked under the "Halfway Point" milestone in the
 | [US 01.05.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/20) | As a player, I want to see the sum of scores of QR codes that I have scanned. | 1 | Medium | Complete |
 | [US 01.06.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/21) | As a player, I want to see the total number of QR codes that I have scanned. | 1 | Low | Complete |
 | [US 01.07.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/24) | As a player, I want to see other player’s profiles. | 4 | Medium | Incomplete |
-| [US 02.01.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/5) | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object. | 8 | High | Incomplete |
+| [US 02.01.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/5) | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object. | 8 | High | Complete |
 | [US 02.02.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/11) | As a player, I want to be able to comment on QR codes. | 1 | Low | Incomplete |
 | [US 02.03.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/13) | As a player, I want to be able to browse QR codes that I own. | 2 | Medium | Complete |
 | [US 02.04.01](https://github.com/CMPUT301W22T36/CodeHunters/issues/15) | As a player, I want to be able to browse QR codes that other players have scanned. | 2 | Medium | Open |

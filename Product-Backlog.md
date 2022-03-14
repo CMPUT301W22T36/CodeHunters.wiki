@@ -1,4 +1,9 @@
-A more in depth view of the backlog can be found on the [backlog project](https://github.com/CMPUT301W22T36/CodeHunters/projects/1). Items marked as "S1" and "S2" in the linked backlog are to be completed for the halfway point.
+A more in depth view of the backlog can be found on the [backlog project](https://github.com/CMPUT301W22T36/CodeHunters/projects/1).
+
+Project Past 2 overview: Items marked as "S1" and "S2" in the linked backlog are to be completed for the halfway point.
+
+Project Past 3 updates: Issues marked under the "Halfway Point" milestone in the linked backlog are to be completed for the halfway point.
+
 
 | **Code** | **Description** | **Story Points** | **Risk Level** | **Status** |
 | --- | :-- | :-: | :-: | :-: |

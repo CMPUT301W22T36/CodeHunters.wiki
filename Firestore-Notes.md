@@ -233,3 +233,5 @@ class PODExample {
 ## Applicable Design Patterns
 - DAO DTO
 - *Table Data Gateway*
+
+![Table Data Gateway](https://github.com/CMPUT301W22T36/CodeHunters/blob/main/doc/Static/TDG_UML.svg)

@@ -232,4 +232,4 @@ class PODExample {
 ---
 ## Applicable Design Patterns
 - DAO DTO
-- Repository pattern
+- *Table Data Gateway*

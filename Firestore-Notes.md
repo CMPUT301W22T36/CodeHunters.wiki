@@ -3,6 +3,12 @@ This section of the wiki is being created as a tool to help us learn about and b
 
 ***
 
+## To Be Stored
+- User(uuid, udid, first name, last name, isOwner)
+- QRCode(id, codeVal)
+- QRComment(id, QRid, comment)
+---
+
 ## From [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model):
 
   - Cloud Firestore is optimized for storing ***large collections*** of ***small documents***.

@@ -7,6 +7,7 @@ This section of the wiki is being created as a tool to help us learn about and b
 - User(uuid, udid, first name, last name, isOwner)
 - QRCode(id, codeVal)
 - QRComment(id, QRid, comment)
+- Photo(id, photo: byte_type)
 ---
 
 ## From [Firestore Data Model](https://firebase.google.com/docs/firestore/data-model):
@@ -238,6 +239,6 @@ class PODExample {
 ---
 ## Applicable Design Patterns
 - DAO DTO
-- *Table Data Gateway*
+- *Table Data Gateway*  (Business Object Mapper)
 
 ![Table Data Gateway](https://github.com/CMPUT301W22T36/CodeHunters/blob/main/doc/Static/TDG_UML.svg)

@@ -13,11 +13,18 @@
 | 9 | 03/01/22 | 18:30 | 21:30 | :heavy_check_mark: | Hua absent (just joined) |
 | 10 | 03/07/22 | 20:15 | 20:55 |  | Connor absent |
 | 11 | 03/08/22 | 18:00 | 20:00 | :heavy_check_mark: | All members present |
+| 12 | 03/15/22 | 16:30 | 20:00 | :heavy_check_mark: | All members present |
 
 -----
 
 
 ## Meeting Minutes
+
+### Meeting 12:
+  - Work session and plan next sprint's work items
+  - Demo of Project Part 3
+    - TA feedback: need to finish the database quickly, as integration will be time-consuming
+    - Current bugs: rotating device reloads the screen, may not prompt to obtain location permissions in certain instances
 
 ### Meeting 11:
   - Work session

@@ -14,7 +14,7 @@
 | 10 | 03/07/22 | 20:15 | 20:55 |  | Connor absent |
 | 11 | 03/08/22 | 18:00 | 20:00 | :heavy_check_mark: | All members present |
 | 12 | 03/15/22 | 16:30 | 20:00 | :heavy_check_mark: | All members present |
-| 13 | 03/22/22 | 16:30 | ? | :heavy_check_mark: | All members present |
+| 13 | 03/22/22 | 16:30 | 20:00 | :heavy_check_mark: | All members present |
 
 -----
 

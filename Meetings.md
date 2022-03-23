@@ -14,11 +14,18 @@
 | 10 | 03/07/22 | 20:15 | 20:55 |  | Connor absent |
 | 11 | 03/08/22 | 18:00 | 20:00 | :heavy_check_mark: | All members present |
 | 12 | 03/15/22 | 16:30 | 20:00 | :heavy_check_mark: | All members present |
+| 13 | 03/22/22 | 16:30 | ? | :heavy_check_mark: | All members present |
 
 -----
 
 
 ## Meeting Minutes
+
+### Meeting 13:
+  - Working on database integration
+  - TA feedback:
+    - Project demonstration: plan for around seven minutes with Q & A.
+    - Have a full integration by next week to allow for bug-resolving and time to practice the project demonstration.
 
 ### Meeting 12:
   - Work session and plan next sprint's work items

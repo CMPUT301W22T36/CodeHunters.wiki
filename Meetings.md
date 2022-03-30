@@ -15,17 +15,25 @@
 | 11 | 03/08/22 | 18:00 | 20:00 | :heavy_check_mark: | All members present |
 | 12 | 03/15/22 | 16:30 | 20:00 | :heavy_check_mark: | All members present |
 | 13 | 03/22/22 | 16:30 | 20:00 | :heavy_check_mark: | All members present |
+| 14 | 03/29/22 | 17:45 | 18:30 | :heavy_check_mark: | Josh absent |
 
 -----
 
 
 ## Meeting Minutes
 
+### Meeting 14:
+  - Most database queries complete, QR code deletion, image upload and download, and integration of social queries remaining
+  - TA feedback:
+    - Complete integration and practice project demonstration
+    - During the demo, will be looking for a fluid demo with features shown methodically and user stories covered in a sequential order
+    - For the Q & A portion, expect to be asked for rational for design choices or implementation strategy
+
 ### Meeting 13:
   - Working on database integration
   - TA feedback:
-    - Project demonstration: plan for around seven minutes with Q & A.
-    - Have a full integration by next week to allow for bug-resolving and time to practice the project demonstration.
+    - Project demonstration: plan for around seven minutes with Q & A
+    - Have a full integration by next week to allow for bug-resolving and time to practice the project demonstration
 
 ### Meeting 12:
   - Work session and plan next sprint's work items

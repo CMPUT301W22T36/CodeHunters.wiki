@@ -1,2 +1,0 @@
-  - GitHub actions unit testing
-  - Approve pull request on GitHub actions pass

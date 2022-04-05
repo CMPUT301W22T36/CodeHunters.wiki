@@ -30,7 +30,7 @@
     - For the Q & A portion, expect to be asked for rational for design choices or implementation strategy
 
 ### Meeting 13:
-  - Working on database integration
+  - Working on database integration, QR comments, integrating the sidebar, and finalizing the social tab
   - TA feedback:
     - Project demonstration: plan for around seven minutes with Q & A
     - Have a full integration by next week to allow for bug-resolving and time to practice the project demonstration
